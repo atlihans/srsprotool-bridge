@@ -1,19 +1,24 @@
 ====================================================================
-  SRS Pro Tool by AtL — J2534 Pass-Thru Köprüsü (v1.0.0)
-  Desteklenen Cihazlar: Mongoose (ODIS / Techstream), Scanmatik 2 Pro,
-  Tactrix OpenPort 2.0, Mini-VCI, Godiag ve tüm SAE J2534-1 kabloları
+AtL J2534 Pass-Thru Bridge v2.0 (UCDS + Ford MS-CAN 125k + 29-Bit)
+SRS Pro Tool · by AtL  |  https://srsprotool.com/coding.html
 ====================================================================
 
-KULLANIM (3 ADIM):
+DESTEKLENEN J2534 KABLO & SÜRÜCÜLER:
+  - UCDS (UCDSYS Ford/Mazda J2534 Pass-Thru — HS-CAN 500k & MS-CAN 125k!)
+  - Scanmatik 2 Pro
+  - Tactrix OpenPort 2.0
+  - DrewTech MongoosePro (Ford / Toyota / JLR / VAG / GM)
+  - VAS 5054A / VAS 6154 / Godiag / VXDIAG
 
-1. Bu ZIP içindeki "AtL-J2534-Bridge.exe" dosyasını masaüstüne veya
-   bir klasöre çıkarın ve çift tıklayarak çalıştırın.
-   (Windows Defender uyarı verirse: "Ek bilgi" -> "Yine de çalıştır")
-
-2. Açılan siyah pencerede cihazınızın (ör. Mongoose) listelendiğini
-   ve "Yerel Kopru Adresi: http://127.0.0.1:25340" yazdığını görün.
-   Test bitene kadar bu pencereyi AÇIK bırakın.
-
-3. Kabloyu aracın OBD-II soketine takın, kontağı AÇIN (motor kapalı),
-   Chrome'da https://srsprotool.com/coding.html sayfasını yenileyip
-   "J2534 Pass-Thru" butonuna tıklayın!
+KURULUM & KULLANIM (3 ADIM):
+  1. Bilgisayarınızda UCDS (veya kullandığınız J2534 cihazının) Windows
+     sürücüsü kurulu olsun.
+  2. Kabloyu bilgisayarın USB portuna ve aracın OBD-II soketine takın,
+     kontağı AÇIN.
+  3. AtL-J2534-Bridge.exe dosyasına çift tıklayın (siyah konsol penceresi
+     açık kalsın — bulduğu UCDS / J2534 sürücüsünü ekranda gösterecektir).
+  4. Chrome / Edge tarayıcıda https://srsprotool.com/coding.html açın ve
+     "🔌 J2534 Pass-Thru" butonuna basın.
+  5. Ford / Mazda araçlarda "🔵 Ford PRO (UCDS)" sekmesinden HS-CAN (500k)
+     ve MS-CAN (125k) modüllerine, As-Built kodlamaya ve servislere
+     otomatik geçiş yapabilirsiniz!
