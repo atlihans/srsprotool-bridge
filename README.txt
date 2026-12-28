@@ -1,24 +1,30 @@
-====================================================================
-AtL J2534 Pass-Thru Bridge v2.0 (UCDS + Ford MS-CAN 125k + 29-Bit)
-SRS Pro Tool · by AtL  |  https://srsprotool.com/coding.html
-====================================================================
+===================================================================
+  Auto Pro Tool by AtL (atldiag.com) — J2534 Pass-Thru Koprusu v3.0
+===================================================================
 
-DESTEKLENEN J2534 KABLO & SÜRÜCÜLER:
-  - UCDS (UCDSYS Ford/Mazda J2534 Pass-Thru — HS-CAN 500k & MS-CAN 125k!)
+YENILIKLER (v3.0 — TAM PROTOKOL MOTORU):
+  1. VW TP 2.0 (Ham CAN 500k) -> Passat B6/B7, Golf 5/6, Jetta, Caddy,
+     Octavia 2, Audi A3 8P'deki 03 ABS, 09 BCM, 15 Airbag, 19 Gateway,
+     44 EPS ve 53 EPB dahil TUM 16 beyne Autel / J2534 ile tam giris!
+  2. ISO 15765 Extended Addressing (ATCEA) -> BMW (6F1) tum 15 beyin
+     ve Toyota BCM / TPMS (750) tam aktif!
+  3. Ford / Mazda MS-CAN (Pin 3 & 11 @ 125 kbps) otomatik gecis!
+  4. K-Line (ISO 14230 KWP2000 Fast Init & ISO 9141-2 @ 10.4k) destegi!
+  5. CAN-FD (500k / 2M) destegi (2020+ yeni nesil araclar)!
+  6. ATH1 Derin CAN Kesif -> Aractaki tum canli beyinleri otomatik bulma!
+
+DESTEKLENEN J2534 CIHAZLARI:
+  - Autel MaxiFlash VCI / Elite / J2534 (MS909 / Ultra / MS908)
   - Scanmatik 2 Pro
   - Tactrix OpenPort 2.0
-  - DrewTech MongoosePro (Ford / Toyota / JLR / VAG / GM)
-  - VAS 5054A / VAS 6154 / Godiag / VXDIAG
+  - DrewTech Mongoose Pro
+  - Orijinal UCDS J2534 / Godiag GD101 / Mini-VCI
 
-KURULUM & KULLANIM (3 ADIM):
-  1. Bilgisayarınızda UCDS (veya kullandığınız J2534 cihazının) Windows
-     sürücüsü kurulu olsun.
-  2. Kabloyu bilgisayarın USB portuna ve aracın OBD-II soketine takın,
-     kontağı AÇIN.
-  3. AtL-J2534-Bridge.exe dosyasına çift tıklayın (siyah konsol penceresi
-     açık kalsın — bulduğu UCDS / J2534 sürücüsünü ekranda gösterecektir).
-  4. Chrome / Edge tarayıcıda https://srsprotool.com/coding.html açın ve
-     "🔌 J2534 Pass-Thru" butonuna basın.
-  5. Ford / Mazda araçlarda "🔵 Ford PRO (UCDS)" sekmesinden HS-CAN (500k)
-     ve MS-CAN (125k) modüllerine, As-Built kodlamaya ve servislere
-     otomatik geçiş yapabilirsiniz!
+KURULUM (3 ADIM):
+  1. Bu ZIP dosyasini bir klasore cikarin ve "AtL-J2534-Bridge.exe"
+     uygulamasina cift tiklayin (Windows uyarisi cikarsa:
+     Ek bilgi -> Yine de calistir).
+  2. Acilan siyah pencerede J2534 cihazinizin listelendigini gorun
+     ve pencereyi acik birakin.
+  3. Chrome veya Edge tarayicinizda https://atldiag.com/coding.html
+     sayfasini acin ve "J2534 Pass-Thru Bagla" butonuna tiklayin.
